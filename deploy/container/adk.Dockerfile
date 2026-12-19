@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.20@sha256:26147acbda4f14c5add9946e2fd2ed543fc402884fd75146bd342a7f6271dc1d
 
 ARG UV_IMAGE=ghcr.io/astral-sh/uv:0.12.7@sha256:95f2aa1fe59274951cfe9b0cbc7972e879ff1004bc8945d130a32eb0dbd85945
-ARG BASE_IMAGE=ghcr.io/tesserix/base-python-adk-3.14:20260829@sha256:5a6fd1863ed7f37f3929cc596d0ec063c3077c11713cd334f14d1df2b30ef386
+ARG BASE_IMAGE=ghcr.io/tesserix/base-python-adk-3.14:20261218@sha256:c4f1db16380a08b53502bb454209a6b0daa209c1f3fb491384754bfce780deb4
 
 FROM ${UV_IMAGE} AS uv
 

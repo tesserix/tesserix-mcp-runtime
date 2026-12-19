@@ -49,8 +49,8 @@ def test_operator_guide_records_build_security_and_rollout_evidence() -> None:
     root_readme = _read(ROOT / "README.md")
 
     for evidence in (
-        "base-python-runtime-3.14:20260829@sha256:",
-        "base-python-adk-3.14:20260829@sha256:",
+        "base-python-runtime-3.14:20261218@sha256:",
+        "base-python-adk-3.14:20261218@sha256:",
         "66,975,933",
         "146,156,861",
         "66,342,726",
@@ -59,7 +59,7 @@ def test_operator_guide_records_build_security_and_rollout_evidence() -> None:
         "read-only root",
         "no runtime shell",
         "OpenTelemetry 1.42.1",
-        "OpenTelemetry 1.44.0",
+        "OpenTelemetry 1.46.2",
         "fresh Syft",
         "inherited layer SBOM",
         "git revert",

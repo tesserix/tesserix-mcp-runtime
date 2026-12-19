@@ -74,7 +74,7 @@ the library default remains loopback-only.
 
 Google ADK 2.8.0 constrains the OpenTelemetry API and SDK to 1.42.1. The
 runtime therefore supports `>=1.42.1,<2`: the immutable ADK base retains 1.42.1
-while the current core lock resolves 1.44.0. Increasing the shared minimum to
+while the current core lock resolves 1.46.2. Increasing the shared minimum to
 1.44 would make the supported ADK image unsatisfiable and is not evidence of a
 newer or safer runtime.
 

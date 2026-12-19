@@ -16,8 +16,8 @@ bridge and has evidence that the all-extras closure is required.
 
 | Variant | Immutable Python 3.14 base | Merged image size | Compressed `docker save` archive |
 | --- | --- | ---: | ---: |
-| Core | `ghcr.io/tesserix/base-python-runtime-3.14:20260829@sha256:3854f5d9d00705b14077bf6715feb9c3bd6d1ad2e41d5594b3c09c0a74c22add` | 66,975,933 bytes | 66,342,726 bytes |
-| ADK | `ghcr.io/tesserix/base-python-adk-3.14:20260829@sha256:5a6fd1863ed7f37f3929cc596d0ec063c3077c11713cd334f14d1df2b30ef386` | 146,156,861 bytes | 145,231,613 bytes |
+| Core | `ghcr.io/tesserix/base-python-runtime-3.14:20261218@sha256:867f4369ce6be4325a6100380d458cb0fd725a8b1aa4247f2afe7faef805bf09` | 66,975,933 bytes | 66,342,726 bytes |
+| ADK | `ghcr.io/tesserix/base-python-adk-3.14:20261218@sha256:c4f1db16380a08b53502bb454209a6b0daa209c1f3fb491384754bfce780deb4` | 146,156,861 bytes | 145,231,613 bytes |
 
 Those arm64 measurements came from the issue verification build with package
 version `0.0.1.dev0`; registry compression and another architecture may differ.
@@ -27,7 +27,7 @@ and exited zero after SIGTERM.
 
 Google ADK 2.8.0 caps its telemetry closure at OpenTelemetry 1.42.1. The shared
 runtime metadata therefore accepts `>=1.42.1,<2`. The immutable ADK base uses
-OpenTelemetry 1.42.1 while the current core lock resolves OpenTelemetry 1.44.0.
+OpenTelemetry 1.42.1 while the current core lock resolves OpenTelemetry 1.46.2.
 Do not raise the common minimum beyond the maintained ADK lane without first
 updating and rebuilding that base.
 
@@ -45,8 +45,8 @@ fallback.
     uv run --frozen python deploy/container/verify.py \
       --image tesserix-mcp-runtime:core \
       --variant core \
-      --base-image ghcr.io/tesserix/base-python-runtime-3.14:20260829@sha256:3854f5d9d00705b14077bf6715feb9c3bd6d1ad2e41d5594b3c09c0a74c22add \
-      --expected-sdk 2.1.1 \
+      --base-image ghcr.io/tesserix/base-python-runtime-3.14:20261218@sha256:867f4369ce6be4325a6100380d458cb0fd725a8b1aa4247f2afe7faef805bf09 \
+      --expected-sdk 2.2.0 \
       --output /tmp/tesserix-mcp-core-runtime.json
 
 Use `deploy/container/adk.Dockerfile`, the ADK base digest from the table, and

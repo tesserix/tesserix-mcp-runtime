@@ -1158,7 +1158,7 @@ def test_streamable_http_transport_binds_manifests_and_drains_before_stop() -> N
 
         assert transport.name == "mcp_streamable_http_transport"
         assert transport.bound_port == 8_000
-        assert transport.sdk_version == "2.1.1"
+        assert transport.sdk_version == "2.2.0"
         assert listener.app is not None
         assert listener.startup_timeout == 2.0
 
@@ -1272,7 +1272,7 @@ def test_official_client_initializes_lists_pings_and_calls_without_a_socket() ->
             "tools/call",
             "tools/list",
         }
-        assert all(event.sdk_version == "2.1.1" for event in telemetry.events)
+        assert all(event.sdk_version == "2.2.0" for event in telemetry.events)
 
         await transport.drain(deadline=100.0)
         await transport.stop()
