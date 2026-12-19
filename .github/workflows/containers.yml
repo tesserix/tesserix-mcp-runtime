@@ -85,7 +85,7 @@ jobs:
             --image "${{ matrix.image }}" \
             --variant "${{ matrix.variant }}" \
             --base-image "${{ matrix.base_image }}" \
-            --expected-sdk 2.1.1 \
+            --expected-sdk 2.2.0 \
             --output "artifacts/${{ matrix.variant }}-runtime.json"
       - name: Save image and record compressed size
         run: |

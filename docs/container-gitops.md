@@ -46,7 +46,7 @@ fallback.
       --image tesserix-mcp-runtime:core \
       --variant core \
       --base-image ghcr.io/tesserix/base-python-runtime-3.14:20261218@sha256:867f4369ce6be4325a6100380d458cb0fd725a8b1aa4247f2afe7faef805bf09 \
-      --expected-sdk 2.1.1 \
+      --expected-sdk 2.2.0 \
       --output /tmp/tesserix-mcp-core-runtime.json
 
 Use `deploy/container/adk.Dockerfile`, the ADK base digest from the table, and

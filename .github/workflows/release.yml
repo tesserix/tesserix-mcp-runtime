@@ -304,13 +304,13 @@ jobs:
             --image "$CORE_REF" \
             --variant core \
             --base-image "$CORE_BASE_IMAGE" \
-            --expected-sdk 2.1.1 \
+            --expected-sdk 2.2.0 \
             --output release-assets/core-runtime.json
           uv run --frozen python deploy/container/verify.py \
             --image "$ADK_REF" \
             --variant adk \
             --base-image "$ADK_BASE_IMAGE" \
-            --expected-sdk 2.1.1 \
+            --expected-sdk 2.2.0 \
             --output release-assets/adk-runtime.json
           docker save --output artifacts/core-image.tar "$CORE_REF"
           docker save --output artifacts/adk-image.tar "$ADK_REF"
@@ -579,11 +579,11 @@ jobs:
           done
           uv run --frozen python deploy/container/verify.py \
             --image "$CORE_REF" --variant core \
-            --base-image "$CORE_BASE_IMAGE" --expected-sdk 2.1.1 \
+            --base-image "$CORE_BASE_IMAGE" --expected-sdk 2.2.0 \
             --output core-staged-smoke.json
           uv run --frozen python deploy/container/verify.py \
             --image "$ADK_REF" --variant adk \
-            --base-image "$ADK_BASE_IMAGE" --expected-sdk 2.1.1 \
+            --base-image "$ADK_BASE_IMAGE" --expected-sdk 2.2.0 \
             --output adk-staged-smoke.json
 
   finalize:
@@ -731,9 +731,9 @@ jobs:
           done
           uv run --frozen python deploy/container/verify.py \
             --image "$CORE_REF" --variant core \
-            --base-image "$CORE_BASE_IMAGE" --expected-sdk 2.1.1 \
+            --base-image "$CORE_BASE_IMAGE" --expected-sdk 2.2.0 \
             --output core-public-smoke.json
           uv run --frozen python deploy/container/verify.py \
             --image "$ADK_REF" --variant adk \
-            --base-image "$ADK_BASE_IMAGE" --expected-sdk 2.1.1 \
+            --base-image "$ADK_BASE_IMAGE" --expected-sdk 2.2.0 \
             --output adk-public-smoke.json
