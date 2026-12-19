@@ -137,7 +137,7 @@ def test_python_sbom_rejects_dependency_version_absent_from_lock(tmp_path: Path)
 def test_image_sbom_proves_base_subset_and_runtime_version(tmp_path: Path) -> None:
     base_sbom = tmp_path / "base.cdx.json"
     image_sbom = tmp_path / "image.cdx.json"
-    base_reference = f"ghcr.io/tesserix/base-python-runtime-3.14:20260829@sha256:{'b' * 64}"
+    base_reference = f"ghcr.io/tesserix/base-python-runtime-3.14:20261218@sha256:{'b' * 64}"
     image_reference = f"ghcr.io/tesserix/tesserix-mcp-runtime:0.1.0-rc.1-core@sha256:{'a' * 64}"
     base_component = {
         "type": "library",

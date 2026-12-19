@@ -47,11 +47,11 @@ jobs:
           - variant: core
             dockerfile: deploy/container/core.Dockerfile
             image: tesserix-mcp-runtime:ci-core
-            base_image: ghcr.io/tesserix/base-python-runtime-3.14:20260829@sha256:3854f5d9d00705b14077bf6715feb9c3bd6d1ad2e41d5594b3c09c0a74c22add
+            base_image: ghcr.io/tesserix/base-python-runtime-3.14:20261218@sha256:867f4369ce6be4325a6100380d458cb0fd725a8b1aa4247f2afe7faef805bf09
           - variant: adk
             dockerfile: deploy/container/adk.Dockerfile
             image: tesserix-mcp-runtime:ci-adk
-            base_image: ghcr.io/tesserix/base-python-adk-3.14:20260829@sha256:5a6fd1863ed7f37f3929cc596d0ec063c3077c11713cd334f14d1df2b30ef386
+            base_image: ghcr.io/tesserix/base-python-adk-3.14:20261218@sha256:c4f1db16380a08b53502bb454209a6b0daa209c1f3fb491384754bfce780deb4
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

@@ -604,7 +604,7 @@ def _matrix_document(results: tuple[LaneResult, ...]) -> dict[str, object]:
         "lanes": [asdict(result) for result in results],
         "passed": all(result.passed for result in results),
         "schema_version": 1,
-        "server_sdk": "2.1.1",
+        "server_sdk": "2.2.0",
     }
 
 

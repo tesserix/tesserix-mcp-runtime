@@ -160,8 +160,8 @@ An ADK server pins that wheel and hash in its own application lock, then imports
 the single runtime ADK bridge delivered by issue #11. It installs the ADK base
 package without the ADK `all`, `google-adk`, `temporal`, `postgres`, or provider
 extras. A production image may instead inherit the verified
-`base-python-adk-3.14:20260829` image by digest
-`sha256:5a6fd1863ed7f37f3929cc596d0ec063c3077c11713cd334f14d1df2b30ef386`.
+`base-python-adk-3.14:20261218` image by digest
+`sha256:c4f1db16380a08b53502bb454209a6b0daa209c1f3fb491384754bfce780deb4`.
 
 The bridge is an adapter, not a core mode. ADK being absent makes only that
 adapter unavailable; importing and installing core continues to work. A future

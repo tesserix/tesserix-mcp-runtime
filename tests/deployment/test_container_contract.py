@@ -7,12 +7,12 @@ ROOT = Path(__file__).parents[2]
 CONTAINER_ROOT = ROOT / "deploy" / "container"
 
 CORE_BASE = (
-    "ghcr.io/tesserix/base-python-runtime-3.14:20260829@"
-    "sha256:3854f5d9d00705b14077bf6715feb9c3bd6d1ad2e41d5594b3c09c0a74c22add"
+    "ghcr.io/tesserix/base-python-runtime-3.14:20261218@"
+    "sha256:867f4369ce6be4325a6100380d458cb0fd725a8b1aa4247f2afe7faef805bf09"
 )
 ADK_BASE = (
-    "ghcr.io/tesserix/base-python-adk-3.14:20260829@"
-    "sha256:5a6fd1863ed7f37f3929cc596d0ec063c3077c11713cd334f14d1df2b30ef386"
+    "ghcr.io/tesserix/base-python-adk-3.14:20261218@"
+    "sha256:c4f1db16380a08b53502bb454209a6b0daa209c1f3fb491384754bfce780deb4"
 )
 UV_IMAGE = (
     "ghcr.io/astral-sh/uv:0.12.7@"

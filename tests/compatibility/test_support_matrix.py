@@ -15,7 +15,7 @@ def test_support_matrix_names_every_evidence_backed_lane() -> None:
     assert matrix["as_of"] == "2026-08-31"
     assert matrix["runtime_python"] == "3.14"
     assert matrix["library_python"] == ["3.12", "3.13", "3.14"]
-    assert matrix["server_sdk"] == {"constraint": ">=2.1.1,<3", "locked": "2.1.1"}
+    assert matrix["server_sdk"] == {"constraint": ">=2.1.1,<3", "locked": "2.2.0"}
     assert matrix["server_fixture"] == {
         "artifacts": ["built-wheel", "built-image"],
         "implementation": "tesserix-mcp-runtime",
@@ -191,7 +191,7 @@ def locked_mcp_version(path: Path) -> str:
 
 
 def test_every_compatibility_environment_locks_the_declared_sdk() -> None:
-    assert locked_mcp_version(ROOT / "uv.lock") == "2.1.1"
+    assert locked_mcp_version(ROOT / "uv.lock") == "2.2.0"
     expected = {
         "client_1_28.py.lock": "1.28.1",
         "client_1_29.py.lock": "1.29.1",
